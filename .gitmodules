@@ -1,0 +1,60 @@
+[submodule "projects/Comfy-Org/ComfyUI"]
+	path = projects/Comfy-Org/ComfyUI
+	url = https://github.com/Comfy-Org/ComfyUI.git
+[submodule "projects/DanielSWolf/rhubarb-lip-sync"]
+	path = projects/DanielSWolf/rhubarb-lip-sync
+	url = https://github.com/DanielSWolf/rhubarb-lip-sync.git
+[submodule "projects/FFmpeg/FFmpeg"]
+	path = projects/FFmpeg/FFmpeg
+	url = https://github.com/FFmpeg/FFmpeg.git
+[submodule "projects/HBAI-Ltd/Toonflow-app"]
+	path = projects/HBAI-Ltd/Toonflow-app
+	url = https://github.com/HBAI-Ltd/Toonflow-app.git
+[submodule "projects/ManimCommunity/manim"]
+	path = projects/ManimCommunity/manim
+	url = https://github.com/ManimCommunity/manim.git
+[submodule "projects/Wan-Video/Wan2.2"]
+	path = projects/Wan-Video/Wan2.2
+	url = https://github.com/Wan-Video/Wan2.2.git
+[submodule "projects/airbnb/lottie-web"]
+	path = projects/airbnb/lottie-web
+	url = https://github.com/airbnb/lottie-web.git
+[submodule "projects/blender/blender"]
+	path = projects/blender/blender
+	url = https://github.com/blender/blender.git
+[submodule "projects/deenukhan/story-animator"]
+	path = projects/deenukhan/story-animator
+	url = https://github.com/deenukhan/story-animator.git
+[submodule "projects/godotengine/godot"]
+	path = projects/godotengine/godot
+	url = https://github.com/godotengine/godot.git
+[submodule "projects/harry0703/MoneyPrinterTurbo"]
+	path = projects/harry0703/MoneyPrinterTurbo
+	url = https://github.com/harry0703/MoneyPrinterTurbo.git
+[submodule "projects/heygen-com/hyperframes"]
+	path = projects/heygen-com/hyperframes
+	url = https://github.com/heygen-com/hyperframes.git
+[submodule "projects/m-bain/whisperX"]
+	path = projects/m-bain/whisperX
+	url = https://github.com/m-bain/whisperX.git
+[submodule "projects/mermaid-js/mermaid"]
+	path = projects/mermaid-js/mermaid
+	url = https://github.com/mermaid-js/mermaid.git
+[submodule "projects/motion-canvas/motion-canvas"]
+	path = projects/motion-canvas/motion-canvas
+	url = https://github.com/motion-canvas/motion-canvas.git
+[submodule "projects/opentoonz/opentoonz"]
+	path = projects/opentoonz/opentoonz
+	url = https://github.com/opentoonz/opentoonz.git
+[submodule "projects/pencil2d/pencil"]
+	path = projects/pencil2d/pencil
+	url = https://github.com/pencil2d/pencil.git
+[submodule "projects/remotion-dev/remotion"]
+	path = projects/remotion-dev/remotion
+	url = https://github.com/remotion-dev/remotion.git
+[submodule "projects/synfig/synfig"]
+	path = projects/synfig/synfig
+	url = https://github.com/synfig/synfig.git
+[submodule "projects/theatre-js/theatre"]
+	path = projects/theatre-js/theatre
+	url = https://github.com/theatre-js/theatre.git
