@@ -1,5 +1,17 @@
 # Educational Animation
 
+## Original toolkit: timeline validation
+
+This early-stage project adds a renderer-independent scene timing validator to a curated collection of upstream tools. Python 3.11 is recommended; no additional dependencies or submodules are required for the validator.
+
+```sh
+python animation_timeline.py examples/water-cycle.json
+python -m unittest discover -s tests -v
+```
+
+The JSON example describes a ten-second water-cycle lesson. Validation checks contiguous integer-millisecond shot boundaries and required actions; it does not render video. See [architecture](docs/architecture.md), [roadmap](docs/roadmap.md), [impact](docs/impact.md), and [contributing](CONTRIBUTING.md). Upstream projects retain their own licenses and are not authored by this repository's maintainer.
+
+
 A collection of 20 upstream projects for building animated educational and explanatory videos.
 
 Each project is a Git submodule pinned to a specific upstream revision. Initialize the modules with `git submodule update --init`. To fetch a single project, append its path. Consult each project's license before redistribution or commercial use.
